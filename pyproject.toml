@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "api-payload-fuzzer"
+version = "1.0.0"
+description = "Property-based API payload fuzzer, edge-case generator & boundary security tester"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+payload-fuzz = "src.cli:main"
